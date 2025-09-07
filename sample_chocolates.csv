@@ -1,0 +1,6 @@
+code,product_name,brands,nutriments.energy-kcal_value,nutriments.sugars_value,nutriments.carbohydrates_value,nutriments.nova-group
+1001,Choco Bar,BrandA,550,45,60,4
+1002,Dark Delight,BrandB,480,20,40,3
+1003,Milky Treat,BrandC,600,50,65,4
+1004,Nutty Crunch,BrandA,430,25,50,3
+1005,Fruit Choco,BrandD,390,30,55,4
